@@ -1,0 +1,68 @@
+/*Styling the header*/
+.header-section{
+display:flex;
+justify-content:space-between;
+align-items: center;
+padding: 10px 10%;
+background-color:#333;
+color: white;
+}
+
+nav {
+display: flex;
+align-items: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+padding: 5px 10px;
+border-radius: 5px;
+transition: background-color 0.3s;
+}
+
+nav a:hover {
+background-color: #555;
+}
+
+nav a.active {
+background-color: #555;
+}
+
+.cta-button { 
+background-color: #ff4757; 
+color: white; 
+padding: 10px 20px; 
+text-decoration: none; 
+border-radius: 5px; 
+transition: 0.3s; 
+} 
+
+.cta-button:hover { 
+background-color: #ff6b81; 
+transform: translateY(-3px); 
+box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+}
+
+/*Styling the main content*/
+.my-biography{
+    background-color:#f4f4f4;
+    padding: 40px;
+    margin:20px auto;
+    width:80%;
+    border-radius:10px;
+}
+
+.sidebar{
+  background-color: green;
+}
+
+/*Styling the Footer*/
+.footer-section{
+    background-color: #333;
+    color:white;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
